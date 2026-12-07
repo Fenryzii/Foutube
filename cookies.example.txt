@@ -1,0 +1,26 @@
+# Netscape HTTP Cookie File
+# ============================================================
+# ESTE É UM MODELO — NÃO USE ESTES VALORES!
+#
+# O cookies.txt (na raiz) é o ÚNICO arquivo com dados pessoais
+# do bot e está no .gitignore, então nunca vai para o GitHub.
+#
+# Para gerar o seu (localmente, com a sua conta logada no navegador):
+#   yt-dlp --cookies-from-browser chrome --cookies cookies.txt
+#   (troque chrome por firefox/edge/opera/safari se preferir)
+#
+# O bot só usa cookies se o arquivo cookies.txt existir na raiz;
+# sem ele, os vídeos são baixados sem login.
+# Copie este arquivo como cookies.example.txt de referência e
+# substitua os campos abaixo pelos valores reais do seu cookie.
+# ============================================================
+
+.youtube.com	TRUE	/	FALSE	0	HSID	COLOQUE_SEU_HSID_AQUI
+.youtube.com	TRUE	/	TRUE	0	SSID	COLOQUE_SEU_SSID_AQUI
+.youtube.com	TRUE	/	FALSE	0	APISID	COLOQUE_SEU_APISID_AQUI
+.youtube.com	TRUE	/	TRUE	0	SAPISID	COLOQUE_SEU_SAPISID_AQUI
+.youtube.com	TRUE	/	TRUE	0	__Secure-1PAPISID	COLOQUE_SEU_1PAPISID_AQUI
+.youtube.com	TRUE	/	TRUE	0	__Secure-3PAPISID	COLOQUE_SEU_3PAPISID_AQUI
+.youtube.com	TRUE	/	FALSE	0	SID	COLOQUE_SEU_SID_AQUI
+.youtube.com	TRUE	/	TRUE	0	__Secure-1PSID	COLOQUE_SEU_1PSID_AQUI
+.youtube.com	TRUE	/	TRUE	0	__Secure-3PSID	COLOQUE_SEU_3PSID_AQUI
