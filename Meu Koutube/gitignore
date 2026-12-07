@@ -1,0 +1,18 @@
+# ============================================================
+# Arquivos que NÃO podem ir para o GitHub (dados pessoais)
+# ============================================================
+
+# Cookies da sua conta do YouTube (o único arquivo com dados pessoais)
+cookies.txt
+
+# Configuração da plataforma de hospedagem (subdomínio, nome do app)
+_.shardcloud
+.env
+
+# Gerados em runtime — baixados/criados automaticamente pelo app
+cache/
+deno/
+__pycache__/
+*.pyc
+*.mp4
+*.zip
