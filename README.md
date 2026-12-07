@@ -78,15 +78,6 @@ Exemplo:
 https://seu-app.example/watch?v=dQw4w9WgXcQ
 ```
 
-## ☁️ Deploy (Shard Cloud)
-
-1. Suba o código para um repositório GitHub (o `.gitignore` já protege seus
-   dados pessoais).
-2. No painel da Shard Cloud, crie um app **Python** com entrypoint `app.py`.
-3. Defina `BASE_URL` com a URL pública do seu app.
-4. (Opcional) Faça upload do seu `cookies.txt` pelo gerenciador de arquivos —
-   ele não precisa estar no repositório.
-
 ## 📁 Estrutura
 
 ```
