@@ -1,4 +1,4 @@
-# 📹 meu-koutube
+# 📹 Foutube
 
 Proxy/downloader de vídeos do YouTube construído com **FastAPI** + **yt-dlp**.
 Dado o ID de um vídeo, o app gera uma página com meta tags Open Graph/Twitter
